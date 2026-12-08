@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Simple orchestrator loop",
+    "description": "Adds the Simple orchestrator loop agent preset that plans, delegates coding to an implementor subagent, has a reviewer verify it, and commits after a clean pass. A Settings page controls the verify-loop cap, the child models, and both role briefs.",
+    "detail": "docs/DETAIL.md"
+  }
+}
