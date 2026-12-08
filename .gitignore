@@ -1,0 +1,14 @@
+# Dependencies and local build output
+node_modules/
+dist/
+*.tgz
+
+# Reviewer scratch space used by the orchestrated loop
+.simple-orchestrator-loop-tmp/
+
+# Editor and OS noise
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/
