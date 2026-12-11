@@ -2,7 +2,7 @@
  * Pack the bundle into dist/ so a DSH profile can install it from a tarball.
  *
  * The archive name follows npm's scoped-package convention, for example
- * `egusgg-dsh-simple-orchestrator-loop-1.0.4.tgz`.
+ * `egusgg-dsh-simple-orchestrator-loop-1.0.5.tgz`.
  */
 
 import { execFileSync } from 'node:child_process'
