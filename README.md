@@ -8,7 +8,7 @@
 
 A lot of orchestration setups are built for hands-off runs, with node graphs, workflow files, and extra services that make it hard to step in once things start moving.
 
-This plugin for [DeepSeek Harness](https://github.com/deepseek-ai/dsh) is built for a different kind of work: keeping the loop small, familiar, and easy to steer.
+This plugin for [DeepSeek Harness](https://deepseek.com/en/harness/) is built for a different kind of work: keeping the loop small, familiar, and easy to steer.
 
 You talk to one orchestrator. It does not write code itself. Instead, it takes one task at a time, briefs an **implementor** to build it, sends the diff to a **reviewer** in a fresh context, and commits once the check is clean. There is no new mental model to learn and no extra scaffolding to maintain. Each round tells you what changed and why, and when a task hits its retry cap or needs a judgment call, the loop pauses and asks you how to proceed.
 
