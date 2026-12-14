@@ -124,7 +124,7 @@ window.__ModuleLoader__.load({
       const [catalog, setCatalog] = React.useState({ status: 'loading', groups: [] })
       React.useEffect(() => {
         let cancelled = false
-        browserCtx.remote.session.modelCatalog().then(
+        browserCtx.remote.models.catalog().then(
           response => {
             if (cancelled) return
             setCatalog(response.ok
@@ -412,7 +412,7 @@ window.__ModuleLoader__.load({
     }
 
     return {
-      inject: ['slots', 'locale', 'configForms', 'remote', 'remote.session'],
+      inject: ['slots', 'locale', 'configForms', 'remote', 'remote.session', 'remote.models'],
       apply(ctx) {
         browserCtx = ctx
         ctx.effect(() => ctx.locale.register(NS, 'en', EN), 'simple-orchestrator-loop: locale')

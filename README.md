@@ -60,7 +60,7 @@ Everything is configured in **Settings → Loop**. Sessions started with another
 
 ### Requirements
 
-- DeepSeek Harness with a web profile (Node.js 24.9 or newer).
+- DeepSeek Harness `0.3.0-rc.2` or newer in the `0.3` line, with a web profile (Node.js 24.9 or newer). On DSH 0.2.x, stay on plugin version 1.0.5.
 - `pnpm` on your `PATH` for the command-line install below.
 - The model catalog available in the deployment, if you want to pick child models in Settings.
 

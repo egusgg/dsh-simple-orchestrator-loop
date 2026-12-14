@@ -1,6 +1,6 @@
 {
   "name": "@egusgg/dsh-simple-orchestrator-loop",
-  "version": "1.0.5",
+  "version": "1.1.0",
   "type": "module",
   "description": "Simple orchestrator loop for DeepSeek Harness: Standard tools plus implementor and reviewer delegation, with a Settings page for the loop.",
   "license": "MIT",
@@ -23,7 +23,8 @@
   },
   "homepage": "https://github.com/egusgg/dsh-simple-orchestrator-loop#readme",
   "engines": {
-    "node": ">=24.9.0"
+    "node": ">=24.9.0",
+    "dsh": "^0.3.0-rc.2"
   },
   "publishConfig": {
     "access": "public"
