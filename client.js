@@ -412,7 +412,7 @@ window.__ModuleLoader__.load({
     }
 
     return {
-      inject: ['slots', 'locale', 'configForms', 'remote', 'remote.session', 'remote.models'],
+      inject: ['slots', 'locale', 'configForms', 'remote', 'remote:session', 'remote:models'],
       apply(ctx) {
         browserCtx = ctx
         ctx.effect(() => ctx.locale.register(NS, 'en', EN), 'simple-orchestrator-loop: locale')
